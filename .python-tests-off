@@ -1,0 +1,2 @@
+A test caps a written PNG at 450000 bytes; on the shared runner it is larger.
+The scoped CI job python-tests (MIL-030 of TirSystem/git-workflows) skips a repository with this file; delete it to run the tests there.
